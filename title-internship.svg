@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 68" width="1000" height="68" role="img" aria-label="Internship">
+  <title>Internship</title>
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#00F5FF"/><stop offset="0.5" stop-color="#7B2FF7"/><stop offset="1" stop-color="#FF2E97"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1000 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient></defs>
+  <rect x="2" y="2" width="996" height="64" rx="32" fill="#0D1117" stroke="url(#flow)" stroke-width="2.5"/>
+  <circle cx="48" cy="34" r="7" fill="#00F5FF"><animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="952" cy="34" r="7" fill="#FF2E97"><animate attributeName="r" values="8;5;8" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="500" y="47" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="1.5" fill="#F0F6FC">Internship</text>
+</svg>
